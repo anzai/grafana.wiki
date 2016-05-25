@@ -136,4 +136,4 @@ ORDER BY (coltime DIV 1200) * 1200
 
 # References
 
-* (Generic SQL Datasource [WIP] #3964)[https://github.com/grafana/grafana/pull/3964]
+* [Generic SQL Datasource [WIP] #3964](https://github.com/grafana/grafana/pull/3964)
