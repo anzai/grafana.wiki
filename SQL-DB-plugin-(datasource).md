@@ -1,6 +1,6 @@
 # Overview
 
-SQL Database is the datasource of Grafana 3.0, which provides the support of both of MySQL and PostgreSQL as a backend database.
+SQL DB database is the datasource of Grafana 3.0, which provides the support of both of MySQL and PostgreSQL as a backend database.
 
 
 Here're the key features.
