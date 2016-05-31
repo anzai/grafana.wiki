@@ -133,6 +133,19 @@ GROUP BY (coltime DIV 1200) * 1200
 ORDER BY (coltime DIV 1200) * 1200
 ```
 
+# Tested versions of RDBMS
+
+* PostgreSQL
+
+| 9.5 | 9.4 | 9.3 | 9.2 | 9.1 |
+|:----|:----|:----|:----|:----|
+| OK  | OK  | (not yet)  | (not yet)  | (not yet)  |
+
+* MySQL
+
+| 5.7 | 5.6 | 5.5 |
+|:----|:----|:----|
+| (not yet) | (not yet) | OK |
 
 # References
 
