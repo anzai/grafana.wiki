@@ -139,7 +139,7 @@ ORDER BY (coltime DIV 1200) * 1200
 
 | 9.5 | 9.4 | 9.3 | 9.2 | 9.1 |
 |:----|:----|:----|:----|:----|
-| OK  | OK  | (not yet)  | (not yet)  | (not yet)  |
+| OK  | OK  | (not yet)  | OK | (not yet)  |
 
 * MySQL
 
